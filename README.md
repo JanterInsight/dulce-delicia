@@ -4,7 +4,7 @@ Página web beta (demo de venta) para **Dulce Delicia**, negocio de cakes y post
 personalizados en La Habana. Stack: **HTML5 + CSS3 + JavaScript vanilla**, sin
 frameworks ni pasos de build. Despliegue: **GitHub Pages**.
 
-- URL pública: https://jantercaza.github.io/dulce-delicia-v2/
+- URL pública: https://janterinsight.github.io/dulce-delicia/
 - Brief: `SPEC.md` · Cómo construir: `BETA-GUIDE.md` · Producto: `PRODUCT.md`
 - Pendientes para la fase alpha: `PENDIENTES-ALPHA.md`
 
@@ -51,11 +51,11 @@ WhatsApp caen a los valores del HTML y la web sigue operativa.
 
 ## Despliegue en GitHub Pages (Opción A: rama main + /docs)
 
-1. Crear el repo en GitHub (p. ej. `dulce-delicia-v2`).
+1. Crear el repo en GitHub (p. ej. `dulce-delicia`).
 2. Copiar el contenido de esta carpeta a la subcarpeta `docs/` del repo
    (o servir desde la raíz como fuente, si se prefiere).
-3. En GitHub: **Settings → Pages → Deploy from a branch** → `main` → `/docs`.
-4. Esperar el deploy y verificar: https://jantercaza.github.io/dulce-delicia-v2/
+3. En GitHub: **Settings → Pages → Deploy from a branch** → `main` → `/root`.
+4. Esperar el deploy y verificar: https://janterinsight.github.io/dulce-delicia/
 
 Todas las rutas son relativas (`./`), así que funciona igual en dominio propio.
 

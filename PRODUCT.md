@@ -32,7 +32,7 @@ La Habana, Cuba. Conectividad móvil limitada: el sitio debe pesar poco, cero de
 
 Capacidades (MVP beta): header/nav sticky + menú hamburguesa; hero; servicios (5 del informe); sobre nosotros; galería con lightbox vanilla; contacto + mapa embebido de Google Maps; formulario vía mailto/Formspree con validación nativa y feedback inline; botón flotante de WhatsApp (`wa.me/5356138878`); footer; SEO (title, description, OG, JSON-LD LocalBusiness); favicon. Contenido servido desde `data/negocio.json`.
 
-Restricciones: vanilla estricto; Lighthouse Performance > 90 y Accessibility > 90; contraste AA (4.5:1); responsive 360/768/1440; español cubano natural; GitHub Pages bajo subruta `/dulce-delicia-v2/`.
+Restricciones: vanilla estricto; Lighthouse Performance > 90 y Accessibility > 90; contraste AA (4.5:1); responsive 360/768/1440; español cubano natural; GitHub Pages bajo subruta `/dulce-delicia/` (repo JanterInsight/dulce-delicia).
 
 ## Brand Commitments
 

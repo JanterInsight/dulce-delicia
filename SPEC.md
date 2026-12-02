@@ -16,7 +16,7 @@
 | **Público objetivo** | Clientes del negocio (consumidores finales) |
 | **Stack** | HTML5 + CSS3 + JavaScript vanilla (sin frameworks, sin build) |
 | **Despliegue** | GitHub Pages |
-| **URL esperada** | https://jantercaza.github.io/dulce-delicia-v2/ |
+| **URL esperada** | https://janterinsight.github.io/dulce-delicia/ (repo real: JanterInsight/dulce-delicia) |
 
 ---
 
@@ -154,7 +154,7 @@
 
 ### Estructura de carpetas
 ```
-dulce-delicia-v2/
+dulce-delicia/
 ├── index.html
 ├── CSS / JS / assets:
 │   ├── css/
@@ -183,7 +183,7 @@ dulce-delicia-v2/
 - Repositorio nuevo en GitHub para este negocio (o monorepo con carpetas — decidir según operativa)
 - **Opción A (recomendada para proyecto privado simple)**: rama `main` con la carpeta `/docs` como fuente en Settings → Pages → *Deploy from a branch* → `main /docs`
 - **Opción B**: rama `gh-pages` generada por GitHub Actions (requiere workflow YML)
-- Verificar que la web cargue con `https://jantercaza.github.io/dulce-delicia-v2/`
+- Verificar que la web cargue con `https://janterinsight.github.io/dulce-delicia/`
 - Incluir `<base>` bien configurado si el repo queda en subcarpeta (paths relativos `./` o absolutos desde root)
 
 ---

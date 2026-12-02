@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jantercaza.github.io/dulce-delicia-v2/sitemap.xml
+Sitemap: https://janterinsight.github.io/dulce-delicia/sitemap.xml
