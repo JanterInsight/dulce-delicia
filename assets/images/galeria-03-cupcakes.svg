@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tres cupcakes con glaseado de remolino">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <g>
+    <path d="M96 186 h48 l-6 62 q-1 8 -9 8 h-18 q-8 0 -9 -8z" fill="#F4A261" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M96 186 q6 -46 24 -46 q18 0 24 46z" fill="#FFF6E9" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M108 158 q8 -12 16 0 M132 142 q8 -12 16 0" fill="none" stroke="#3B1F2B" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="120" cy="134" r="6" fill="#D6336C"/>
+  </g>
+  <g>
+    <path d="M176 170 h48 l-6 78 q-1 8 -9 8 h-18 q-8 0 -9 -8z" fill="#F4A261" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M176 170 q6 -52 24 -52 q18 0 24 52z" fill="#D6336C" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M188 138 q8 -12 16 0 M212 122 q8 -12 16 0" fill="none" stroke="#3B1F2B" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="200" cy="112" r="7" fill="#E9B44C" stroke="#3B1F2B" stroke-width="3.5"/>
+  </g>
+  <g>
+    <path d="M256 186 h48 l-6 62 q-1 8 -9 8 h-18 q-8 0 -9 -8z" fill="#F4A261" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M256 186 q6 -46 24 -46 q18 0 24 46z" fill="#FFF6E9" stroke="#3B1F2B" stroke-width="4"/>
+    <path d="M268 158 q8 -12 16 0 M292 142 q8 -12 16 0" fill="none" stroke="#3B1F2B" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="280" cy="134" r="6" fill="#2A9D8F"/>
+  </g>
+</svg>

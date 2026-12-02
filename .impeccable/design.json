@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T01:29:26.474Z",
+  "title": "Design System: Dulce Delicia — Dulce envuelto",
+  "extensions": {
+    "colorMeta": {
+      "wrapping-paper": {
+        "role": "neutral",
+        "displayName": "Papel de regalo vainilla",
+        "canonical": "#FFF6E9",
+        "tonalRamp": ["#0C0B09", "#27231D", "#484137", "#675F54", "#8A8276", "#ACA397", "#CFCAC1", "#F0EEEB"]
+      },
+      "tag-paper": {
+        "role": "neutral",
+        "displayName": "Papel de etiqueta",
+        "canonical": "#FFFDF8",
+        "tonalRamp": ["#0B0B0A", "#252422", "#44423E", "#62605C", "#85837F", "#A6A4A0", "#CCCAC7", "#EFEEED"]
+      },
+      "cocoa-ink": {
+        "role": "neutral",
+        "displayName": "Tinta cacao",
+        "canonical": "#3B1F2B",
+        "tonalRamp": ["#0F090C", "#301E25", "#563844", "#765662", "#9A7885", "#BD99A7", "#DCC3CC", "#F5EBEF"]
+      },
+      "cocoa-soft": {
+        "role": "neutral",
+        "displayName": "Cacao suave",
+        "canonical": "#7A5A66",
+        "tonalRamp": ["#0F090B", "#2F1E25", "#563844", "#765662", "#9A7885", "#BD99A6", "#DCC3CC", "#F5EBEF"]
+      },
+      "raspberry": {
+        "role": "primary",
+        "displayName": "Frambuesa segura",
+        "canonical": "#C2185B",
+        "tonalRamp": ["#1B0208", "#49001C", "#7E0036", "#B10350", "#DE3B71", "#FF6A94", "#FEB2C2", "#FFE8EC"]
+      },
+      "raspberry-bright": {
+        "role": "primary",
+        "displayName": "Frambuesa brillante",
+        "canonical": "#D6336C",
+        "tonalRamp": ["#1B0208", "#49001D", "#7D0037", "#B10451", "#DE3B72", "#FF6B95", "#FEB2C2", "#FFE8EC"]
+      },
+      "raspberry-tint": {
+        "role": "primary",
+        "displayName": "Frambuesa tierno",
+        "canonical": "#FBE3EE",
+        "tonalRamp": ["#0E0A0C", "#2B2026", "#4F3C45", "#6E5A63", "#927C86", "#B49DA8", "#D5C6CD", "#F3ECEF"]
+      },
+      "whatsapp-green": {
+        "role": "secondary",
+        "displayName": "Verde WhatsApp profundo",
+        "canonical": "#0C7A57",
+        "tonalRamp": ["#020F08", "#002C1D", "#004F37", "#047251", "#389772", "#5DBA93", "#A0DABE", "#DFF4EA"]
+      },
+      "whatsapp-green-deep": {
+        "role": "secondary",
+        "displayName": "Verde WhatsApp profundo (hover)",
+        "canonical": "#0A6547",
+        "tonalRamp": ["#030E09", "#002C1D", "#034F37", "#1E7152", "#479574", "#6AB795", "#A6D8C0", "#E1F4EA"]
+      },
+      "whatsapp-green-tint": {
+        "role": "secondary",
+        "displayName": "Verde tierno",
+        "canonical": "#E2F2EC",
+        "tonalRamp": ["#090C0B", "#1E2623", "#394641", "#56645F", "#798782", "#9AA9A3", "#C3CDC9", "#EBEFEE"]
+      },
+      "ribbon-band": {
+        "role": "neutral",
+        "displayName": "Banda de cinta",
+        "canonical": "#571E33",
+        "tonalRamp": ["#13070B", "#391723", "#662C40", "#884A5E", "#AE6D81", "#D28EA2", "#ECBBC9", "#FCE9EE"]
+      },
+      "ribbon-band-soft": {
+        "role": "neutral",
+        "displayName": "Banda de cinta suave",
+        "canonical": "#8A3350",
+        "tonalRamp": ["#15060A", "#400F21", "#731D3D", "#963E5A", "#BE617D", "#E3839E", "#F8B5C6", "#FFE8ED"]
+      },
+      "turquesa": {
+        "role": "tertiary",
+        "displayName": "Turquesa",
+        "canonical": "#2A9D8F",
+        "tonalRamp": ["#010F0C", "#002B26", "#004E46", "#017065", "#209789", "#4DB9AB", "#99D9CF", "#DDF4F0"]
+      },
+      "dorado": {
+        "role": "tertiary",
+        "displayName": "Dorado",
+        "canonical": "#E9B44C",
+        "tonalRamp": ["#120900", "#312100", "#573D02", "#7C5A06", "#A97A00", "#CF9B2D", "#E8C587", "#FAEDD6"]
+      },
+      "lila": {
+        "role": "tertiary",
+        "displayName": "Lila",
+        "canonical": "#B497BD",
+        "tonalRamp": ["#0E090F", "#2C1E31", "#503758", "#705578", "#93779C", "#B699BF", "#D6C2DD", "#F3EBF5"]
+      },
+      "durazno": {
+        "role": "tertiary",
+        "displayName": "Durazno",
+        "canonical": "#F4A261",
+        "tonalRamp": ["#150701", "#3A1B00", "#653400", "#904C04", "#BB6D29", "#DF8F4E", "#F5BD94", "#FFEADB"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "H1 del hero; el único tamaño fluido del sistema (clamp 2.25–3.5rem). Voz de cake-topper: solo celebración."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección (H2) acompañados de sello circular; text-wrap balance."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de tarjeta (etiquetas, contacto, footer), wordmark de la marca y los números grandes 50%."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Párrafos e intros de sección; medida máxima 65ch con text-wrap pretty."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Capa pequeña y segura: chips, botones, créditos de la cinta, nav, etiquetas de formulario. Nunito Sans 800."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 1px 2px rgba(59, 31, 43, 0.06), 0 6px 16px rgba(59, 31, 43, 0.08)",
+        "purpose": "Sombra de reposo de todo objeto apoyado en papel: etiqueta de regalo, tarjeta de contacto, item de galería, botón, bloque 50/50, rótulo del flotante."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 2px 4px rgba(59, 31, 43, 0.08), 0 14px 28px rgba(59, 31, 43, 0.12)",
+        "purpose": "Respuesta a estado: hover de botón, etiqueta e item de galería; panel de nav abierto; burbuja flotante."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 4px 8px rgba(59, 31, 43, 0.12), 0 24px 48px rgba(59, 31, 43, 0.18)",
+        "purpose": "Techo del vocabulario de elevación; reserva para elevaciones mayores."
+      },
+      {
+        "name": "hero-drop-shadow",
+        "value": "drop-shadow(0 18px 28px rgba(59, 31, 43, 0.16))",
+        "purpose": "Exclusivo del pastel ilustrado del hero: posa la ilustración SVG sobre el papel de regalo."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Easing único del sistema (exponencial suave); usado en toda transición de estado."
+      },
+      {
+        "name": "dur-fast",
+        "value": "160ms",
+        "purpose": "Botones, enlaces, hamburguesa del nav."
+      },
+      {
+        "name": "dur-mid",
+        "value": "280ms",
+        "purpose": "Etiquetas de regalo, items de galería, burbuja flotante."
+      },
+      {
+        "name": "dur-slow",
+        "value": "520ms",
+        "purpose": "Zoom de la imagen dentro del item de galería; la transición más lenta permitida."
+      },
+      {
+        "name": "hero-float",
+        "value": "@keyframes hero-float { from { transform: translateY(6px) rotate(-0.6deg); } to { transform: translateY(-10px) rotate(0.6deg); } } — 6s, alternate infinite",
+        "purpose": "El único momento orquestado de la página: flotación del pastel del hero."
+      },
+      {
+        "name": "prefers-reduced-motion",
+        "value": "animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto",
+        "purpose": "Neutraliza toda animación decorativa y el scroll suave cuando el usuario pide movimiento reducido."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "900px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "nav-collapse", "value": "899px" },
+      { "name": "floater-compact", "value": "480px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (WhatsApp)",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "El CTA verde: la única acción de la página (encargar por WhatsApp). Pastilla con icono, sube 2px al hover.",
+      "html": "<a class=\"ds-btn-whatsapp\" href=\"https://wa.me/5356138878\"><svg class=\"ds-btn-whatsapp__icon\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z\"/></svg>Escríbenos por WhatsApp</a>",
+      "css": ".ds-btn-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3); padding: var(--space-3) var(--space-6); border: 2px solid transparent; border-radius: var(--radius-pill); background: var(--color-accent); color: #FFFFFF; font-family: var(--font-body); font-size: var(--text-sm); font-weight: 800; letter-spacing: 0.01em; text-decoration: none; cursor: pointer; box-shadow: var(--shadow-sm); transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }\n.ds-btn-whatsapp__icon { width: 20px; height: 20px; flex: none; }\n.ds-btn-whatsapp:hover, .ds-btn-whatsapp:focus-visible { background: var(--color-accent-hover); color: #FFFFFF; transform: translateY(-2px); box-shadow: var(--shadow-md); }\n.ds-btn-whatsapp:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Secondary Button (Ghost)",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "La voz tranquila junto al CTA verde: borde cacao que se invierte a relleno cacao en hover. Usa parco (\"Ver galería\").",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#galeria\">Ver galería</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3); padding: var(--space-3) var(--space-6); border: 2px solid var(--color-ink); border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 800; text-decoration: none; cursor: pointer; transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out); }\n.ds-btn-ghost:hover, .ds-btn-ghost:focus-visible { background: var(--color-ink); color: var(--color-bg); transform: translateY(-2px); }\n.ds-btn-ghost:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Trust Chip",
+      "kind": "chip",
+      "refersTo": "trust-chip",
+      "description": "Etiqueta de papel pequeña con la que el Hero estampa sus tres promesas (mensajería, diseños a medida, reserva 50/50).",
+      "html": "<span class=\"ds-chip\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M1 16V8a1 1 0 0 1 1-1h10v9\"/><rect x=\"13\" y=\"10\" width=\"6\" height=\"6\" rx=\"1\"/><circle cx=\"7\" cy=\"18\" r=\"1.8\"/><circle cx=\"17\" cy=\"18\" r=\"1.8\"/></svg>Mensajería a toda La Habana</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); background: var(--color-surface); border: 2px solid var(--color-primary-tint); border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--text-xs); font-weight: 800; color: var(--color-primary); }\n.ds-chip svg { width: 16px; height: 16px; flex: none; }"
+    },
+    {
+      "name": "Gift Tag (service card)",
+      "kind": "card",
+      "refersTo": "gift-tag",
+      "description": "La tarjeta-objeto del sistema: etiqueta de regalo con ojal, esquina plegada y cordel; flota y gira levemente en hover.",
+      "html": "<article class=\"ds-tag\"><span class=\"ds-tag__hole\" aria-hidden=\"true\"></span><span class=\"ds-tag__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 21h14\"/><path d=\"M6.5 21v-6a1.5 1.5 0 0 1 1.5-1.5h8a1.5 1.5 0 0 1 1.5 1.5v6\"/><path d=\"M9 13.5V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4.5\"/><path d=\"M12 7V4\"/><path d=\"M12 4c1 1 1.4 1.6 1.4 2.3a1.4 1.4 0 0 1-2.8 0C10.6 5.6 11 5 12 4z\"/></svg></span><h3 class=\"ds-tag__title\">Cakes y postres personalizados</h3><p class=\"ds-tag__text\">Diseños a tu medida para cumpleaños, bodas y cualquier celebración.</p></article>",
+      "css": ".ds-tag { position: relative; display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-8) var(--space-5) var(--space-6); background: var(--color-surface); border: 2px solid var(--color-ink); border-radius: var(--radius-tag); box-shadow: var(--shadow-sm); font-family: var(--font-body); color: var(--color-ink); transition: transform var(--dur-mid) var(--ease-out), box-shadow var(--dur-mid) var(--ease-out); }\n.ds-tag:hover { transform: translateY(-6px) rotate(-0.4deg); box-shadow: var(--shadow-md); }\n.ds-tag::after { content: \"\"; position: absolute; top: -2px; right: -2px; width: 0; height: 0; border-style: solid; border-width: 0 20px 20px 0; border-color: transparent var(--color-primary-tint) transparent transparent; border-top-right-radius: var(--radius-tag); }\n.ds-tag__hole { position: absolute; top: var(--space-4); left: var(--space-4); width: 22px; height: 22px; border: 2px solid var(--color-ink); border-radius: 50%; background: var(--color-bg); }\n.ds-tag__icon { display: grid; place-items: center; width: 52px; height: 52px; margin-left: var(--space-8); border-radius: 50%; background: var(--color-primary-tint); color: var(--color-primary); }\n.ds-tag__icon svg { width: 28px; height: 28px; }\n.ds-tag__title { font-family: var(--font-display); font-weight: 400; font-size: var(--text-lg); line-height: var(--leading-tight); }\n.ds-tag__text { font-size: var(--text-sm); color: var(--color-ink-muted); }"
+    },
+    {
+      "name": "Specialties Ribbon",
+      "kind": "custom",
+      "refersTo": "specialties-ribbon",
+      "description": "Cinta estructural con extremos en V: la franja densa de especialidades bajo el hero, en tira de créditos.",
+      "html": "<div class=\"ds-ribbon\"><p class=\"ds-ribbon__title\">Especialidades de la casa</p><div class=\"ds-ribbon__credits\"><span class=\"ds-ribbon__credit\">Cakes personalizados</span><span class=\"ds-ribbon__sep\">·</span><span class=\"ds-ribbon__credit\">Variedad de sabores</span><span class=\"ds-ribbon__sep\">·</span><span class=\"ds-ribbon__credit\">Diseños a medida</span><span class=\"ds-ribbon__sep\">·</span><span class=\"ds-ribbon__credit\">Mensajería La Habana</span><span class=\"ds-ribbon__sep\">·</span><span class=\"ds-ribbon__credit\">Reserva 50/50</span></div></div>",
+      "css": ".ds-ribbon { padding: var(--space-8) var(--space-10); background: var(--color-band); color: #FFFFFF; clip-path: polygon(26px 0, calc(100% - 26px) 0, 100% 50%, calc(100% - 26px) 100%, 26px 100%, 0 50%); font-family: var(--font-body); }\n.ds-ribbon__title { font-family: var(--font-display); font-weight: 400; font-size: var(--text-xl); text-align: center; color: #FFFFFF; margin-bottom: var(--space-5); }\n.ds-ribbon__credits { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: var(--space-2) var(--space-4); text-align: center; }\n.ds-ribbon__credit { font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF; white-space: nowrap; }\n.ds-ribbon__sep { color: var(--color-dorado); font-weight: 800; }"
+    },
+    {
+      "name": "Section Seal",
+      "kind": "custom",
+      "refersTo": "section-seal",
+      "description": "Sello circular de pastelería que estampa cada título de sección; el emblema interior cambia por sección y siempre remata con punto dorado.",
+      "html": "<svg class=\"ds-seal\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle cx=\"32\" cy=\"32\" r=\"29\" fill=\"none\" stroke=\"#3B1F2B\" stroke-width=\"2.5\" stroke-dasharray=\"5 4\"/><path d=\"M18 44h28v-7q0-5-5-5H23q-5 0-5 5z\" fill=\"#D6336C\"/><path d=\"M18 37q4-11 14-11t14 11\" fill=\"none\" stroke=\"#3B1F2B\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"20\" r=\"3\" fill=\"#E9B44C\"/></svg>",
+      "css": ".ds-seal { width: 52px; height: 52px; flex: none; }"
+    },
+    {
+      "name": "Form Field",
+      "kind": "input",
+      "refersTo": "form-field",
+      "description": "Campo del formulario de encargo: cartulina de 8px con borde cacao suave; el foco pasa a verde con anillo.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field__label\">Nombre</span><input class=\"ds-field__input\" type=\"text\" placeholder=\"Tu nombre\" autocomplete=\"name\"></label>",
+      "css": ".ds-field { display: grid; gap: var(--space-2); font-family: var(--font-body); }\n.ds-field__label { font-size: var(--text-sm); font-weight: 800; color: var(--color-ink); }\n.ds-field__input { width: 100%; padding: var(--space-3) var(--space-4); background: var(--color-surface); border: 2px solid #D8C3CC; border-radius: var(--radius-sm); font: inherit; color: var(--color-ink); caret-color: var(--color-accent); transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out); }\n.ds-field__input::placeholder { color: var(--color-ink-muted); }\n.ds-field__input:focus { outline: none; border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(12, 122, 87, 0.25); }\n.ds-field__input[aria-invalid=\"true\"] { border-color: var(--color-primary); }"
+    },
+    {
+      "name": "Floating WhatsApp",
+      "kind": "custom",
+      "description": "Compañero permanente abajo a la derecha: burbuja verde de 56px más rótulo-pastilla; se compacta al acercarse al footer.",
+      "html": "<div class=\"ds-whatsapp-float\"><a class=\"ds-whatsapp-float__label\" href=\"https://wa.me/5356138878\">Escríbenos por WhatsApp</a><a class=\"ds-whatsapp-float__bubble\" href=\"https://wa.me/5356138878\" aria-label=\"Escríbenos por WhatsApp\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z\"/></svg></a></div>",
+      "css": ".ds-whatsapp-float { position: fixed; right: var(--space-5); bottom: var(--space-5); z-index: 90; display: inline-flex; align-items: center; gap: var(--space-3); font-family: var(--font-body); }\n.ds-whatsapp-float__bubble { display: grid; place-items: center; width: 56px; height: 56px; flex: none; background: var(--color-accent); border-radius: 50%; box-shadow: var(--shadow-md); color: #FFFFFF; transition: transform var(--dur-mid) var(--ease-out), background-color var(--dur-mid) var(--ease-out), width var(--dur-mid) var(--ease-out), height var(--dur-mid) var(--ease-out); }\n.ds-whatsapp-float__bubble svg { width: 30px; height: 30px; }\n.ds-whatsapp-float__bubble:hover, .ds-whatsapp-float__bubble:focus-visible { background: var(--color-accent-hover); transform: scale(1.06); }\n.ds-whatsapp-float__label { padding: var(--space-2) var(--space-4); background: var(--color-surface); border: 2px solid var(--color-accent); border-radius: var(--radius-pill); box-shadow: var(--shadow-sm); font-size: var(--text-sm); font-weight: 800; color: var(--color-ink); text-decoration: none; white-space: nowrap; }\n.ds-whatsapp-float__label:hover { background: var(--color-accent-tint); color: var(--color-ink); }\n.ds-whatsapp-float.is-compact .ds-whatsapp-float__label { display: none; }\n.ds-whatsapp-float.is-compact .ds-whatsapp-float__bubble { width: 44px; height: 44px; }\n.ds-whatsapp-float.is-compact .ds-whatsapp-float__bubble svg { width: 24px; height: 24px; }"
+    },
+    {
+      "name": "Gallery Lightbox",
+      "kind": "custom",
+      "description": "Diálogo modal a pantalla completa sobre cacao al 92%: imagen centrada, caption en papel y tres botones redondos.",
+      "html": "<div class=\"ds-lightbox\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Imagen ampliada\"><button type=\"button\" class=\"ds-lightbox__btn ds-lightbox__close\" aria-label=\"Cerrar\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button><button type=\"button\" class=\"ds-lightbox__btn ds-lightbox__prev\" aria-label=\"Imagen anterior\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 5l-7 7 7 7\"/></svg></button><button type=\"button\" class=\"ds-lightbox__btn ds-lightbox__next\" aria-label=\"Imagen siguiente\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\"/></svg></button><figure class=\"ds-lightbox__figure\"><img class=\"ds-lightbox__img\" src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E\" alt=\"\"><figcaption class=\"ds-lightbox__caption\">Tres leches con merengue</figcaption></figure></div>",
+      "css": ".ds-lightbox { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: var(--space-5); background: rgba(59, 31, 43, 0.92); font-family: var(--font-body); }\n.ds-lightbox[hidden] { display: none; }\n.ds-lightbox__figure { display: grid; gap: var(--space-4); justify-items: center; max-width: min(720px, 100%); margin: 0; }\n.ds-lightbox__img { width: 100%; max-height: 72vh; object-fit: contain; border-radius: var(--radius-md); background: var(--color-surface); }\n.ds-lightbox__caption { color: var(--color-bg); font-size: var(--text-sm); font-weight: 700; text-align: center; }\n.ds-lightbox__btn { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; background: var(--color-surface); border: 2px solid var(--color-ink); border-radius: 50%; color: var(--color-ink); cursor: pointer; transition: transform var(--dur-fast) var(--ease-out); }\n.ds-lightbox__btn svg { width: 22px; height: 22px; }\n.ds-lightbox__btn:hover { transform: scale(1.08); }\n.ds-lightbox__close { top: var(--space-5); right: var(--space-5); }\n.ds-lightbox__prev { left: var(--space-4); top: 50%; transform: translateY(-50%); }\n.ds-lightbox__next { right: var(--space-4); top: 50%; transform: translateY(-50%); }\n.ds-lightbox__prev:hover, .ds-lightbox__next:hover { transform: translateY(-50%) scale(1.08); }"
+    },
+    {
+      "name": "Washi-Tape Panel",
+      "kind": "card",
+      "description": "Panel blanco sujeto al papel de regalo con dos tiras de washi tape dorado; aloja \"Sobre nosotros\" y \"Contacto\".",
+      "html": "<section class=\"ds-panel-washi\"><div class=\"ds-panel-washi__inner\"><h2 class=\"ds-panel-washi__title\">Sobre nosotros</h2><p class=\"ds-panel-washi__text\">Somos Dulce Delicia, un negocio de cakes y postres personalizados en La Habana.</p></div></section>",
+      "css": ".ds-panel-washi { position: relative; padding: var(--space-16) var(--space-5); background: var(--color-surface); border-block: 2px solid rgba(59, 31, 43, 0.12); font-family: var(--font-body); color: var(--color-ink); }\n.ds-panel-washi::before, .ds-panel-washi::after { content: \"\"; position: absolute; width: 96px; height: 26px; background: var(--color-dorado); opacity: 0.55; }\n.ds-panel-washi::before { top: -13px; left: 12%; transform: rotate(-3deg); }\n.ds-panel-washi::after { bottom: -13px; right: 10%; transform: rotate(2.5deg); }\n.ds-panel-washi__title { font-family: var(--font-display); font-weight: 400; font-size: var(--text-2xl); line-height: var(--leading-tight); }\n.ds-panel-washi__text { font-size: var(--text-sm); color: var(--color-ink-muted); max-width: 60ch; margin-top: var(--space-3); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Dulce envuelto",
+    "overview": "La web de Dulce Delicia no es una plantilla con colores pastel: es un regalo de celebración envuelto en papel de regalo cubano. El suelo de la página es papel de regalo vainilla (`wrapping-paper`) con un patrón tenue de moños y lunares frambuesa dibujado en SVG; sobre ese suelo se apoyan objetos físicos del mundo del envoltorio — cintas estructurales con extremos plegados, etiquetas de regalo colgantes con su ojal y su cordón, sellos circulares de pastelería estampados al lado de cada título, y una cinta adhesiva dorada que sujeta los paneles blancos. La tinta de todo el sistema es cacao (`cocoa-ink`); la frambuesa es la marca; el verde WhatsApp es la acción.\n\nLa densidad es media y generosa: una sola columna de lectura en móvil, bloques amplios en escritorio, y un ritmo de secciones que alterna suelo de papel con paneles blancos enmascarados con washi tape. Nada es infinitesimal ni apretado: los radios arrancan en 8px, los botones son pastillas, los medallones de icono son círculos. La artesanía vive en los detalles del envoltorio (esquina plegada de la etiqueta, extremos en V de la cinta, anillo punteado del sello), no en gradientes ni efectos. El único movimiento continuo de la página es la flotación del pastel del hero; todo lo demás responde a la interacción.\n\nLos rechazos visuales confirmados, heredados del contrato de dirección: la landing genérica (headline centrado + fila de cards idénticas), el cliché del rubro (crema + serif alta + terracota), los halos de sombra de offset cero, y cualquier color de acción que no sea el verde WhatsApp.",
+    "keyCharacteristics": [
+      "Papel de regalo vainilla como suelo, con patrón SVG de moños y lunares frambuesa a baja opacidad.",
+      "La página entera habla en tinta cacao (`cocoa-ink`); cero negro puro, cero gris.",
+      "Frambuesa de dos niveles: la brillante decora, la segura escribe.",
+      "Un solo color de acción en todo el sitio: verde WhatsApp profundo.",
+      "Cintas, etiquetas, sellos y washi tape como vocabulario estructural, no como adornos.",
+      "Ilustraciones SVG planas con trazo cacao uniforme y paleta de celebración limitada.",
+      "Movimiento orquestado único (la flotación del hero); el resto es respuesta de estado."
+    ],
+    "rules": [
+      {
+        "name": "The One-Action-Color Rule",
+        "body": "El verde WhatsApp (`whatsapp-green`) es el único color que significa \"actúa\". Todo lo que se puede tocar para encargar —botón, enlace, burbuja flotante, submit del formulario— es verde; nada más en la página lo es. Si un elemento nuevo necesita gritar \"acción\", se pinta de verde o no es una acción.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Raspberries Rule",
+        "body": "La frambuesa tiene exactamente dos temperaturas y nunca se intercambian: `raspberry` (`#C2185B`) cuando la frambuesa lleva texto (5.48:1 verificado); `raspberry-bright` (`#D6336C`) cuando decora formas grandes y fondos. Un texto frambuesa escrito con la brillante es un error de contraste, no una variante.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper-Ground Rule",
+        "body": "No hay blanco puro ni gris en el sistema: toda superficie es papel (`wrapping-paper` o `tag-paper`) y toda tinta es cacao. Los \"grises\" del sistema son cacao con alfa (`rgba(59,31,43,0.12)` en divisores y hairlines).",
+        "section": "colors"
+      },
+      {
+        "name": "The Cake-Topper Rule",
+        "body": "Caprasimo decora objetos de celebración: titulares, la marca y los números grandes (50%). Nunito Sans ejecuta la interfaz: botones, nav, formularios, chips, cuerpo. Si un texto funcional aparece en Caprasimo, perdió su trabajo; si un titular aparece en Nunito 800, perdió su fiesta.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cocoa-Shadow Rule",
+        "body": "Toda sombra del sistema está teñida de cacao (`rgba(59,31,43,…)`), nunca de negro puro, y siempre es un par offset + blur — jamás un halo de offset cero. La excepción legítima es el anillo de foco (`box-shadow: 0 0 0 3px rgba(12,122,87,0.25)` de los inputs), que es un estado, no una elevación.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat-At-Rest Rule",
+        "body": "Las superficies de papel son planas. Solo llevan sombra los objetos que se pueden pulsar o que deben despegarse: botones, etiquetas, tarjetas, galería, flotante, header.",
+        "section": "elevation"
+      },
+      {
+        "name": "The V-End Rule",
+        "body": "Los extremos en V son propiedad exclusiva de la cinta estructural. Si un bloque nuevo quiere parecer una cinta, se gana el clip-path; si no, se queda con sus esquinas de cartulina.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Pill Rule",
+        "body": "Si el usuario lo pulsa, es pastilla. Los únicos rectángulos pulsables del sistema son los inputs (8px, porque escriben, no se pulsan) y los items de galería (12px, porque son fotos enmarcadas).",
+        "section": "shapes"
+      },
+      {
+        "name": "The Single Float Rule",
+        "body": "La página contiene exactamente una animación continua —la flotación del pastel del hero— y todas las demás son respuestas a estado de 520ms o menos. Si algo se mueve sin que el usuario lo haya pedido, perdió su lugar en este sistema.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do pinta toda acción de verde WhatsApp (`whatsapp-green`) —botón, enlace, burbuja, submit— y reserva la frambuesa para la marca y los acentos de contenido.",
+      "Do escribe los textos frambuesa con `raspberry` (`#C2185B`) y usa `raspberry-bright` (`#D6336C`) solo en decoración y formas grandes.",
+      "Do mantén las dos geometrías del envoltorio: pastilla para lo pulsable, esquina de etiqueta (14px + esquina plegada + ojal) para las tarjetas-objeto.",
+      "Do dibuja nuevas ilustraciones con trazo cacao (`#3B1F2B`, round caps), paleta de celebración limitada (`turquesa`, `dorado`, `lila`, `durazno`) y el halo `#F9E3D9` detrás del sujeto.",
+      "Do verifica contraste antes de estrenar color: texto normal ≥ 4.5:1 sobre su fondo real; elementos de interfaz ≥ 3:1.",
+      "Do anima solo como respuesta de estado con `--ease-out` y las duraciones 160/280/520ms; si la animación es continua, que sea una sola por página."
+    ],
+    "donts": [
+      "Don't introduzcas un segundo color de acción: si no es verde WhatsApp, no es un CTA.",
+      "Don't uses blanco puro, negro puro ni grises: toda superficie es papel (`wrapping-paper`/`tag-paper`) y toda tinta es cacao.",
+      "Don't bajes las esquinas de 8px ni recortes elementos con `clip-path` — los extremos en V son solo de la cinta estructural.",
+      "Don't pongas Caprasimo en texto funcional (botones, nav, formulario, cuerpo): la voz de cake-topper es solo para titulares, marca y números grandes.",
+      "Don't inventes sombras de halo (offset cero) ni sombras negras: toda elevación es un par offset + blur teñido de cacao, y solo sobre objetos interactivos.",
+      "Don't sustituyas las ilustraciones placeholder por fotos sin reemplazar también sus captions y sus marcas `TODO(alpha)`, ni exportes la portilla OG a PNG sin actualizar el `og:image` del `head`."
+    ]
+  }
+}

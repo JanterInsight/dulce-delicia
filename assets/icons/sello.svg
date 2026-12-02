@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#3B1F2B" stroke-width="3" stroke-dasharray="5 4"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#3B1F2B" stroke-width="2.5"/>
+  <!-- Moneda partida 50/50: motivo de la reserva -->
+  <path d="M32 16 a16 16 0 0 1 0 32z" fill="#D6336C"/>
+  <path d="M32 16 a16 16 0 0 0 0 32z" fill="#FFF6E9" stroke="#3B1F2B" stroke-width="2.5"/>
+  <path d="M32 16 v32" stroke="#3B1F2B" stroke-width="2.5"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3B1F2B">50/50</text>
+</svg>

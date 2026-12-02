@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pastel de cumpleaños con rosetas y velas">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <rect x="108" y="196" width="184" height="66" rx="10" fill="#D6336C" stroke="#3B1F2B" stroke-width="4"/>
+  <rect x="108" y="196" width="184" height="13" rx="6.5" fill="#C2185B" stroke="#3B1F2B" stroke-width="4"/>
+  <g fill="#FFF6E9" stroke="#3B1F2B" stroke-width="3.5">
+    <circle cx="136" cy="232" r="12"/><circle cx="168" cy="232" r="12"/><circle cx="200" cy="232" r="12"/>
+    <circle cx="232" cy="232" r="12"/><circle cx="264" cy="232" r="12"/>
+  </g>
+  <rect x="124" y="142" width="152" height="54" rx="10" fill="#F4A261" stroke="#3B1F2B" stroke-width="4"/>
+  <rect x="124" y="142" width="152" height="12" rx="6" fill="#C2185B" stroke="#3B1F2B" stroke-width="4"/>
+  <g fill="#FFF6E9" stroke="#3B1F2B" stroke-width="3.5">
+    <circle cx="150" cy="176" r="10"/><circle cx="200" cy="176" r="10"/><circle cx="250" cy="176" r="10"/>
+  </g>
+  <path d="M124 142 q10 -22 26 -12 q6 -18 26 -8 q14 -10 26 8 q18 4 26 12z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <g stroke="#3B1F2B" stroke-width="4" stroke-linecap="round">
+    <path d="M160 118 v-26"/><path d="M200 112 v-26"/><path d="M240 118 v-26"/>
+  </g>
+  <path d="M160 86 q8 -10 16 0 q-8 6 -16 0z" fill="#E9B44C" stroke="#3B1F2B" stroke-width="3.5"/>
+  <path d="M200 80 q8 -10 16 0 q-8 6 -16 0z" fill="#2A9D8F" stroke="#3B1F2B" stroke-width="3.5"/>
+  <path d="M240 86 q8 -10 16 0 q-8 6 -16 0z" fill="#D6336C" stroke="#3B1F2B" stroke-width="3.5"/>
+</svg>

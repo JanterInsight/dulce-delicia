@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Pastel de celebración con cajas de regalo y confeti sobre fondo de papel de regalo vainilla">
+  <!-- Portilla Open Graph (SVG). TODO(alpha): exportar PNG/JPG definitivo con fotos reales -->
+  <rect width="1200" height="630" fill="#FFF6E9"/>
+  <g opacity="0.5">
+    <circle cx="600" cy="315" r="290" fill="#F9E3D9"/>
+    <circle cx="600" cy="315" r="230" fill="#FFFDF8"/>
+  </g>
+
+  <!-- Confeti -->
+  <g>
+    <rect x="180" y="120" width="26" height="26" rx="5" fill="#D6336C" transform="rotate(-18 193 133)"/>
+    <rect x="1010" y="150" width="24" height="24" rx="5" fill="#2A9D8F" transform="rotate(24 1022 162)"/>
+    <rect x="150" y="500" width="22" height="22" rx="5" fill="#E9B44C" transform="rotate(38 161 511)"/>
+    <rect x="1050" y="480" width="24" height="24" rx="5" fill="#D6336C" transform="rotate(-12 1062 492)"/>
+    <path d="M300 90 q14 -20 28 0 q-14 10 -28 0z" fill="#B497BD"/>
+    <path d="M900 80 q14 -20 28 0 q-14 10 -28 0z" fill="#2A9D8F"/>
+    <circle cx="240" cy="300" r="9" fill="#E9B44C"/>
+    <circle cx="980" cy="330" r="9" fill="#D6336C"/>
+  </g>
+
+  <!-- Cajas de regalo -->
+  <g>
+    <rect x="250" y="420" width="130" height="110" rx="12" fill="#D6336C" stroke="#3B1F2B" stroke-width="7"/>
+    <rect x="250" y="420" width="130" height="28" rx="12" fill="#C2185B" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M315 420 v110" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M315 402 q-32 -26 -50 -12 q-9 12 18 21 q21 6 32 -9z" fill="#E9B44C" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M315 402 q32 -26 50 -12 q9 12 -18 21 q-21 6 -32 -9z" fill="#E9B44C" stroke="#3B1F2B" stroke-width="7"/>
+  </g>
+  <g>
+    <rect x="830" y="450" width="105" height="80" rx="12" fill="#2A9D8F" stroke="#3B1F2B" stroke-width="7"/>
+    <rect x="830" y="450" width="105" height="22" rx="10" fill="#218377" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M882 450 v80" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M882 432 q-27 -22 -42 -10 q-8 10 15 17 q17 5 27 -7z" fill="#E9B44C" stroke="#3B1F2B" stroke-width="7"/>
+    <path d="M882 432 q27 -22 42 -10 q8 10 -15 17 q-17 5 -27 -7z" fill="#E9B44C" stroke="#3B1F2B" stroke-width="7"/>
+  </g>
+
+  <!-- Plato de pie -->
+  <path d="M420 540 h190 v18 q0 14 -14 14 h-162 q-14 0 -14 -14z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="7"/>
+  <path d="M465 572 v34 q0 14 14 14 h62 q14 0 14 -14 v-34z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="7"/>
+  <rect x="414" y="606" width="202" height="20" rx="10" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="7"/>
+
+  <!-- Pastel de 3 capas -->
+  <rect x="386" y="440" width="258" height="100" rx="14" fill="#F4A261" stroke="#3B1F2B" stroke-width="7"/>
+  <rect x="386" y="440" width="258" height="20" rx="10" fill="#C2185B" stroke="#3B1F2B" stroke-width="7"/>
+  <g fill="#FFF6E9" stroke="#3B1F2B" stroke-width="6">
+    <circle cx="428" cy="498" r="20"/><circle cx="476" cy="498" r="20"/><circle cx="524" cy="498" r="20"/>
+    <circle cx="572" cy="498" r="20"/><circle cx="612" cy="498" r="20"/>
+  </g>
+  <rect x="408" y="330" width="214" height="110" rx="14" fill="#F6C892" stroke="#3B1F2B" stroke-width="7"/>
+  <rect x="408" y="330" width="214" height="20" rx="10" fill="#D6336C" stroke="#3B1F2B" stroke-width="7"/>
+  <g fill="#FFF6E9" stroke="#3B1F2B" stroke-width="6">
+    <circle cx="448" cy="392" r="18"/><circle cx="496" cy="392" r="18"/><circle cx="544" cy="392" r="18"/><circle cx="590" cy="392" r="18"/>
+  </g>
+  <rect x="438" y="230" width="156" height="100" rx="14" fill="#F4A261" stroke="#3B1F2B" stroke-width="7"/>
+  <rect x="438" y="230" width="156" height="19" rx="9.5" fill="#C2185B" stroke="#3B1F2B" stroke-width="7"/>
+  <g fill="#FFF6E9" stroke="#3B1F2B" stroke-width="6">
+    <circle cx="472" cy="282" r="17"/><circle cx="516" cy="282" r="17"/><circle cx="560" cy="282" r="17"/>
+  </g>
+  <path d="M438 230 q14 -40 38 -22 q6 -34 38 -16 q22 -18 38 12 q24 6 38 26z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="7"/>
+  <circle cx="486" cy="196" r="10" fill="#D6336C"/>
+  <circle cx="516" cy="184" r="10" fill="#E9B44C"/>
+  <circle cx="546" cy="196" r="10" fill="#2A9D8F"/>
+</svg>

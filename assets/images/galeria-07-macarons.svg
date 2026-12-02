@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Torre de macarons de colores">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <g stroke="#3B1F2B" stroke-width="4">
+    <path d="M118 236 q0 -34 34 -34 h96 q34 0 34 34 q0 10 -10 10 h-144 q-10 0 -10 -10z" fill="#E9B44C"/>
+    <path d="M128 196 q0 -34 34 -34 h76 q34 0 34 34 q0 10 -10 10 h-124 q-10 0 -10 -10z" fill="#D6336C"/>
+    <path d="M118 156 q0 -34 34 -34 h96 q34 0 34 34 q0 10 -10 10 h-144 q-10 0 -10 -10z" fill="#2A9D8F"/>
+    <path d="M128 116 q0 -34 34 -34 h76 q34 0 34 34 q0 10 -10 10 h-124 q-10 0 -10 -10z" fill="#B497BD"/>
+    <path d="M140 76 q0 -34 34 -34 h56 q34 0 34 34 q0 10 -10 10 h-104 q-10 0 -10 -10z" fill="#F4A261"/>
+  </g>
+</svg>

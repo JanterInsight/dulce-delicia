@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Porción de flan con caramelo">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <path d="M124 214 h152 l-14 44 q-2 8 -10 8 h-104 q-8 0 -10 -8z" fill="#F6C892" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M124 214 h152 v-18 h-152z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M130 196 q70 -20 140 0 q-70 16 -140 0z" fill="#B9722E" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M132 176 q68 -22 136 0 l-136 20z" fill="#F4A261" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M138 160 q64 -20 124 0" fill="none" stroke="#3B1F2B" stroke-width="4"/>
+  <circle cx="200" cy="150" r="8" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="3.5"/>
+</svg>

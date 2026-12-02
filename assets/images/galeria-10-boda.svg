@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pastel de dos pisos para boda con flores">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <rect x="106" y="208" width="188" height="52" rx="10" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M106 226 h188" stroke="#D6336C" stroke-width="6"/>
+  <g fill="#FFFDF8" stroke="#3B1F2B" stroke-width="3.5">
+    <circle cx="136" cy="240" r="9"/><circle cx="168" cy="240" r="9"/><circle cx="200" cy="240" r="9"/>
+    <circle cx="232" cy="240" r="9"/><circle cx="264" cy="240" r="9"/>
+  </g>
+  <rect x="136" y="140" width="128" height="68" rx="10" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M136 158 h128" stroke="#D6336C" stroke-width="6"/>
+  <path d="M146 140 q6 -22 20 -12 q8 -16 24 -6 q14 -8 24 8 q16 4 20 10z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <circle cx="176" cy="126" r="8" fill="#D6336C" stroke="#3B1F2B" stroke-width="3.5"/>
+  <circle cx="200" cy="118" r="8" fill="#E9B44C" stroke="#3B1F2B" stroke-width="3.5"/>
+  <circle cx="224" cy="126" r="8" fill="#2A9D8F" stroke="#3B1F2B" stroke-width="3.5"/>
+</svg>

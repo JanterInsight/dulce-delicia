@@ -1,0 +1,85 @@
+/* ==========================================================================
+   tokens.css — Sistema de diseño "Dulce envuelto" (Dulce Delicia)
+   Mundo visual: papel de regalo, cintas y etiquetas de celebración cubana.
+   Todos los colores de texto verifican contraste AA (>= 4.5:1) sobre su fondo.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: papel de regalo vainilla y tintas ---- */
+  --color-bg: #FFF6E9;            /* vainilla: suelo de papel de regalo */
+  --color-surface: #FFFDF8;       /* superficie de tarjetas (etiquetas) */
+  --color-ink: #3B1F2B;           /* cacao: texto principal (13.8:1) */
+  --color-ink-muted: #7A5A66;     /* cacao suave: texto secundario (5.6:1) */
+
+  /* ---- Color: frambuesa (marca) ---- */
+  --color-primary: #C2185B;       /* frambuesa texto seguro AA (5.4:1) */
+  --color-primary-bright: #D6336C;/* frambuesa display / decoración (>=3:1 grande) */
+  --color-primary-tint: #FBE3EE;  /* fondo frambuesa suave */
+
+  /* ---- Color: verde WhatsApp (único color de acción) ---- */
+  --color-accent: #0C7A57;        /* verde profundo (5.8:1 / texto blanco 5.9:1) */
+  --color-accent-hover: #0A6547;
+  --color-accent-tint: #E2F2EC;
+
+  /* ---- Color: banda de cinta (franjas estructurales) ---- */
+  --color-band: #571E33;          /* frambuesa-cacao (texto blanco 12.9:1) */
+  --color-band-soft: #8A3350;
+
+  /* ---- Paleta de ilustración (consistente en todos los SVG) ---- */
+  --color-turquesa: #2A9D8F;
+  --color-dorado: #E9B44C;
+  --color-lila: #B497BD;
+  --color-durazno: #F4A261;
+
+  /* ---- Tipografía ---- */
+  --font-display: "Caprasimo", "Georgia", serif;       /* letras de cake-topper */
+  --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.8125rem;    /* 13px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: 1.75rem;     /* 28px */
+  --text-3xl: 2.25rem;     /* 36px */
+  --text-hero: clamp(2.25rem, 5.5vw, 3.5rem); /* display máx 6rem */
+
+  --leading-tight: 1.15;
+  --leading-base: 1.6;
+  --measure: 65ch;         /* ancho de lectura cómodo */
+
+  /* ---- Espaciado (escala 4/8px) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---- Radios ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-tag: 14px;      /* etiqueta de regalo */
+  --radius-pill: 999px;
+
+  /* ---- Sombras (offset + blur suave, nunca halo de offset cero) ---- */
+  --shadow-sm: 0 1px 2px rgba(59, 31, 43, 0.06), 0 6px 16px rgba(59, 31, 43, 0.08);
+  --shadow-md: 0 2px 4px rgba(59, 31, 43, 0.08), 0 14px 28px rgba(59, 31, 43, 0.12);
+  --shadow-lg: 0 4px 8px rgba(59, 31, 43, 0.12), 0 24px 48px rgba(59, 31, 43, 0.18);
+
+  /* ---- Layout ---- */
+  --container: 1120px;
+  --header-h: 72px;
+
+  /* ---- Movimiento ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* ease-out exponencial */
+  --dur-fast: 160ms;
+  --dur-mid: 280ms;
+  --dur-slow: 520ms;
+}

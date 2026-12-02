@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Brownies apilados con nueces">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <path d="M112 236 h176 v-44 h-176z" fill="#6B4226" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M124 192 h152 v-44 h-152z" fill="#7E4E2D" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M136 148 h128 v-40 h-128z" fill="#6B4226" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M136 148 h128 v-8 h-128z" fill="#4A2C19"/>
+  <g stroke="#3B1F2B" stroke-width="3.5">
+    <path d="M170 224 q10 -12 22 -4 M240 220 q10 -14 22 -6 M200 180 q10 -12 22 -4"/>
+  </g>
+  <circle cx="160" cy="132" r="9" fill="#E9B44C" stroke="#3B1F2B" stroke-width="3.5"/>
+  <circle cx="244" cy="132" r="9" fill="#E9B44C" stroke="#3B1F2B" stroke-width="3.5"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Porción de tres leches cubierto de merengue">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <path d="M120 210 h160 l-16 56 q-2 8 -10 8 h-108 q-8 0 -10 -8z" fill="#F6C892" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M120 210 h160 v-14 h-160z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M120 196 q40 -30 80 -8 q40 -22 80 8 q-40 18 -80 6 q-40 12 -80 -6z" fill="#FFFDF8" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M150 196 q6 -18 14 -6 M200 190 q6 -20 14 -6 M250 196 q6 -18 14 -6" fill="none" stroke="#3B1F2B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="168" cy="238" r="5" fill="#D6336C"/>
+  <circle cx="232" cy="238" r="5" fill="#E9B44C"/>
+</svg>

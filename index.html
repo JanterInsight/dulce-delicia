@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dulce Delicia | Cakes y postres personalizados en La Habana</title>
+  <meta name="description" content="Cakes y postres personalizados para tus celebraciones. Variedad de sabores, diseños a tu medida, mensajería a toda La Habana y reserva 50/50. Escríbenos por WhatsApp.">
+  <meta name="theme-color" content="#C2185B">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CU">
+  <meta property="og:title" content="Dulce Delicia | Cakes y postres personalizados en La Habana">
+  <meta property="og:description" content="Cakes y postres personalizados para tus celebraciones, con mensajería a toda La Habana y sistema de reserva 50/50.">
+  <meta property="og:image" content="https://jantercaza.github.io/dulce-delicia-v2/assets/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Tipografía: Caprasimo (display) + Nunito Sans (cuerpo), sin bloquear render -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="stylesheet" href="./css/main.css">
+
+  <!-- Datos estructurados: negocio local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Dulce Delicia",
+    "description": "Cakes y postres personalizados para celebraciones, con variedad de sabores, diseños personalizados, mensajería a toda La Habana y sistema de reserva 50/50.",
+    "telephone": "+5356138878",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "La Habana",
+      "addressRegion": "La Habana",
+      "addressCountry": "CU"
+    },
+    "areaServed": ["Habana Vieja", "Arroyo Naranjo", "Boyeros", "La Habana"]
+  }
+  </script>
+</head>
+<body data-whatsapp="5356138878">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio">
+        <svg class="brand__seal" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" fill="#C2185B"/>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="#FFF6E9" stroke-width="2" stroke-dasharray="4 3"/>
+          <path d="M18 42h28v-7q0-5-5-5H23q-5 0-5 5z" fill="#FFF6E9"/>
+          <path d="M18 35q4-11 14-11t14 11" fill="none" stroke="#FFF6E9" stroke-width="3" stroke-linecap="round"/>
+          <path d="M15 42q0 6 6 6h22q6 0 6-6" fill="none" stroke="#FFF6E9" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="19" r="3" fill="#E9B44C"/>
+        </svg>
+        <span class="brand__name">Dulce Delicia<span class="brand__tagline">Cakes y postres</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="nav-menu" aria-label="Menú principal" hidden>
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Inicio</a></li>
+          <li><a class="nav__link" href="#servicios">Servicios</a></li>
+          <li><a class="nav__link" href="#galeria">Galería</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+          <li class="nav__cta">
+            <a class="btn btn--whatsapp btn--small" href="#contacto" data-wa>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              Escríbenos
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div>
+          <h1 class="hero__title">Cakes y postres personalizados para tus <em>celebraciones</em></h1>
+          <p class="hero__sub">Variedad de sabores y diseños personalizados, con mensajería a toda La Habana. Aparta tu pedido con el 50% y paga el resto a la entrega.</p>
+          <div class="hero__cta-row">
+            <a class="btn btn--whatsapp" href="#contacto" data-wa>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              Escríbenos por WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#galeria">Ver galería</a>
+          </div>
+          <ul class="hero__trust">
+            <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 16V8a1 1 0 0 1 1-1h10v9"/><rect x="13" y="10" width="6" height="6" rx="1"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Mensajería a toda La Habana</li>
+            <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M12 9c-2 0-3.5 1.6-3.5 3.5S10 16 12 18c2-2 3.5-3.6 3.5-5.5S14 9 12 9z"/><path d="M5 21h14"/></svg>Diseños a tu medida</li>
+            <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg>Reserva 50/50</li>
+          </ul>
+        </div>
+        <img class="hero__art" src="./assets/images/hero-cake.svg" alt="Pastel de celebración de varias capas con rosetas de merengue, junto a cajas de regalo y confeti" width="520" height="420">
+      </div>
+    </section>
+
+    <!-- ===================== Cinta de especialidades ===================== -->
+    <div class="container">
+      <div class="ribbon">
+        <p class="ribbon__title">Especialidades de la casa</p>
+        <div class="ribbon__credits">
+          <span class="ribbon__credit">Cakes personalizados</span><span class="ribbon__sep">·</span>
+          <span class="ribbon__credit">Variedad de sabores</span><span class="ribbon__sep">·</span>
+          <span class="ribbon__credit">Diseños a medida</span><span class="ribbon__sep">·</span>
+          <span class="ribbon__credit">Mensajería La Habana</span><span class="ribbon__sep">·</span>
+          <span class="ribbon__credit">Reserva 50/50</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== Servicios ===================== -->
+    <section class="section" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="container">
+        <div class="section__head">
+          <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="#3B1F2B" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <path d="M18 44h28v-7q0-5-5-5H23q-5 0-5 5z" fill="#D6336C"/>
+            <path d="M18 37q4-11 14-11t14 11" fill="none" stroke="#3B1F2B" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="20" r="3" fill="#E9B44C"/>
+          </svg>
+          <div>
+            <h2 class="section__title" id="servicios-titulo">Lo que hacemos</h2>
+            <p class="section__intro">Todo lo que necesitas para tu celebración, en un solo lugar.</p>
+          </div>
+        </div>
+
+        <div class="servicios__grid">
+          <article class="tag tag--featured">
+            <span class="tag__hole" aria-hidden="true"></span>
+            <span class="tag__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14"/><path d="M6.5 21v-6a1.5 1.5 0 0 1 1.5-1.5h8a1.5 1.5 0 0 1 1.5 1.5v6"/><path d="M9 13.5V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4.5"/><path d="M12 7V4"/><path d="M12 4c1 1 1.4 1.6 1.4 2.3a1.4 1.4 0 0 1-2.8 0C10.6 5.6 11 5 12 4z"/></svg>
+            </span>
+            <h3 class="tag__title">Cakes y postres personalizados</h3>
+            <p class="tag__text">Diseños a tu medida para cumpleaños, bodas y cualquier celebración. Cuéntanos tu idea y la hacemos realidad.</p>
+          </article>
+
+          <article class="tag">
+            <span class="tag__hole" aria-hidden="true"></span>
+            <span class="tag__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 12h11l-1.2 7a2 2 0 0 1-2 1.7H9.7a2 2 0 0 1-2-1.7z"/><path d="M7.2 12a4.8 4.8 0 0 1 9.6 0"/><path d="M12 7.2V5"/><circle cx="12" cy="4" r="1"/></svg>
+            </span>
+            <h3 class="tag__title">Variedad de sabores</h3>
+            <p class="tag__text">Opciones para todos los gustos, sostenibles para cada ocasión.</p>
+          </article>
+
+          <article class="tag">
+            <span class="tag__hole" aria-hidden="true"></span>
+            <span class="tag__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.2-4L16.6 4.6a2.05 2.05 0 0 1 2.9 2.9L8.1 19z"/><path d="M14.6 6.6l2.9 2.9"/></svg>
+            </span>
+            <h3 class="tag__title">Diseños personalizados</h3>
+            <p class="tag__text">Cuéntanos tu idea, elegimos juntos los detalles y la llevamos al pastel.</p>
+          </article>
+
+          <article class="tag">
+            <span class="tag__hole" aria-hidden="true"></span>
+            <span class="tag__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V8a1 1 0 0 1 1-1h10v9"/><rect x="13" y="10" width="6" height="6" rx="1"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+            </span>
+            <h3 class="tag__title">Mensajería a toda La Habana</h3>
+            <p class="tag__text">Entregamos a domicilio donde estés, con el cuidado que un dulce merece.</p>
+          </article>
+
+          <article class="tag">
+            <span class="tag__hole" aria-hidden="true"></span>
+            <span class="tag__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3 class="tag__title">Sistema de reserva 50/50</h3>
+            <p class="tag__text">Aparta tu pedido con el 50% y pagas el resto a la entrega. Sin complicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Sobre nosotros ===================== -->
+    <section class="section section--panel" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container sobre__grid">
+        <div>
+          <h2 class="section__title" id="sobre-titulo">Sobre nosotros</h2>
+          <p class="section__intro">Somos <strong>Dulce Delicia</strong>, un negocio de cakes y postres personalizados en La Habana. Trabajamos diseños a la medida de cada celebración, con variedad de sabores y la atención directa que merece un encargo tan especial.</p>
+          <ul class="sobre__values">
+            <li class="sobre__value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Mensajería a toda La Habana</li>
+            <li class="sobre__value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Diseños personalizados para cada ocasión</li>
+            <li class="sobre__value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Atención directa por WhatsApp</li>
+          </ul>
+        </div>
+
+        <div class="reserva">
+          <div class="reserva__half">
+            <p class="reserva__pct">50%</p>
+            <p><strong>Al encargar.</strong> Confirmas tu pedido con la mitad del precio y apartamos tu fecha.</p>
+          </div>
+          <div class="reserva__half">
+            <p class="reserva__pct">50%</p>
+            <p><strong>A la entrega.</strong> Pagas el resto al recibir tu pedido, donde coordines contigo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Galería ===================== -->
+    <section class="section" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <div class="section__head">
+          <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="#3B1F2B" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <path d="M18 44h28v-7q0-5-5-5H23q-5 0-5 5z" fill="#2A9D8F"/>
+            <path d="M18 37q4-11 14-11t14 11" fill="none" stroke="#3B1F2B" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="20" r="3" fill="#E9B44C"/>
+          </svg>
+          <div>
+            <h2 class="section__title" id="galeria-titulo">Galería</h2>
+            <p class="section__intro">Algunos de nuestros estilos. Toca cualquier imagen para verla más grande.</p>
+          </div>
+        </div>
+
+        <div class="galeria__grid">
+          <!-- TODO(alpha): reemplazar por fotos reales de trabajos (referencia: anuncio Revolico) -->
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-01-tres-leches.svg" data-caption="Tres leches con merengue — ilustración de referencia">
+            <img src="./assets/images/galeria-01-tres-leches.svg" alt="Porción de tres leches cubierto de merengue" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Tres leches <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-02-cumpleanos.svg" data-caption="Pastel de cumpleaños con rosetas y velas — ilustración de referencia">
+            <img src="./assets/images/galeria-02-cumpleanos.svg" alt="Pastel de cumpleaños decorado con rosetas y velas" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Cumpleaños <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-03-cupcakes.svg" data-caption="Cupcakes con glaseado de remolino — ilustración de referencia">
+            <img src="./assets/images/galeria-03-cupcakes.svg" alt="Tres cupcakes con glaseado de remolino" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Cupcakes <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-04-cake-pops.svg" data-caption="Cake pops de colores — ilustración de referencia">
+            <img src="./assets/images/galeria-04-cake-pops.svg" alt="Cake pops de colores en palillos" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Cake pops <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-05-cheesecake.svg" data-caption="Cheesecake con frutos rojos — ilustración de referencia">
+            <img src="./assets/images/galeria-05-cheesecake.svg" alt="Porción de cheesecake con frutos rojos" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Cheesecake <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-06-tarta-frutas.svg" data-caption="Tarta de frutas — ilustración de referencia">
+            <img src="./assets/images/galeria-06-tarta-frutas.svg" alt="Tarta de frutas con base de masa y crema" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Tarta de frutas <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-07-macarons.svg" data-caption="Macarons de colores — ilustración de referencia">
+            <img src="./assets/images/galeria-07-macarons.svg" alt="Torre de macarons de colores" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Macarons <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-08-brownies.svg" data-caption="Brownies con nueces — ilustración de referencia">
+            <img src="./assets/images/galeria-08-brownies.svg" alt="Brownies apilados con nueces" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Brownies <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-09-flan.svg" data-caption="Flan con caramelo — ilustración de referencia">
+            <img src="./assets/images/galeria-09-flan.svg" alt="Porción de flan con caramelo" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Flan <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+          <button type="button" class="galeria__item" data-src="./assets/images/galeria-10-boda.svg" data-caption="Pastel de dos pisos para boda — ilustración de referencia">
+            <img src="./assets/images/galeria-10-boda.svg" alt="Pastel de dos pisos para boda decorado con flores" loading="lazy" decoding="async" width="400" height="300">
+            <span class="galeria__caption">Bodas <span class="galeria__zoom">Ampliar</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contacto + Ubicación ===================== -->
+    <section class="section section--panel" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container">
+        <div class="section__head">
+          <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="#3B1F2B" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <path d="M32 14a18 18 0 0 1 0 36z" fill="#0C7A57"/>
+            <path d="M32 14a18 18 0 0 0 0 36z" fill="#FFF6E9" stroke="#3B1F2B" stroke-width="2.5"/>
+            <path d="M32 14v36" stroke="#3B1F2B" stroke-width="2.5"/>
+          </svg>
+          <div>
+            <h2 class="section__title" id="contacto-titulo">Contacto y ubicación</h2>
+            <p class="section__intro">Escríbenos por WhatsApp y convenimos los detalles de tu encargo.</p>
+          </div>
+        </div>
+
+        <div class="contacto__grid">
+          <div>
+            <div class="contacto__card">
+              <span class="contacto__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              </span>
+              <div>
+                <h3>WhatsApp</h3>
+                <p><a href="#contacto" data-wa-display>+53 5 6138878</a> — llamadas o WhatsApp</p>
+                <p><a class="btn btn--whatsapp btn--small" href="#contacto" data-wa>Escribir ahora</a></p>
+              </div>
+            </div>
+
+            <div class="contacto__card">
+              <span class="contacto__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              </span>
+              <div>
+                <h3>Teléfono</h3>
+                <p><a href="tel:+5356138878" data-wa-display>+53 5 6138878</a></p>
+              </div>
+            </div>
+
+            <div class="contacto__card">
+              <span class="contacto__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div>
+                <h3>Puntos de recogida</h3>
+                <ul class="puntos__list">
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Habana Vieja</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Arroyo Naranjo</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Boyeros</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contacto__card">
+              <span class="contacto__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <h3>Horario</h3>
+                <p>Pendiente de confirmar con el cliente.</p>
+                <!-- TODO(alpha): añadir horario real cuando el cliente lo confirme -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario: valida y envía el encargo por WhatsApp -->
+          <form class="form" id="contacto-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="campo-nombre">Nombre</label>
+              <input class="field__input" id="campo-nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required>
+              <p class="field__error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="campo-telefono">Teléfono</label>
+              <input class="field__input" id="campo-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="5XXX XXXX" required>
+              <p class="field__error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="campo-email">Correo <span class="field__optional">(opcional)</span></label>
+              <input class="field__input" id="campo-email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+              <p class="field__error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="campo-mensaje">Tu encargo</label>
+              <textarea class="field__input" id="campo-mensaje" name="mensaje" placeholder="Fecha, tipo de pastel, sabores y cualquier detalle que quieras" required></textarea>
+              <p class="field__error" role="alert"></p>
+            </div>
+            <button class="btn btn--whatsapp" type="submit">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              Enviar por WhatsApp
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p style="font-size: var(--text-xs); color: var(--color-ink-muted);">Usamos tus datos solo para responder tu encargo.</p>
+          </form>
+        </div>
+
+        <!-- Mapa -->
+        <div class="mapa">
+          <iframe class="mapa__frame" src="https://maps.google.com/maps?q=Habana%20Vieja%2C%20La%20Habana%2C%20Cuba&z=14&output=embed" title="Mapa de puntos de recogida en La Habana (Habana Vieja)" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="mapa__foot">
+            <span>Recogidas en Habana Vieja, Arroyo Naranjo y Boyeros</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=Habana+Vieja%2C+La+Habana%2C+Cuba" target="_blank" rel="noopener">Ver en Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__title">Dulce Delicia</p>
+          <p class="site-footer__note">Cakes y postres personalizados para tus celebraciones, con mensajería a toda La Habana y sistema de reserva 50/50.</p>
+        </div>
+        <div>
+          <p class="site-footer__title">Contacto</p>
+          <ul class="site-footer__list">
+            <li>WhatsApp: <a href="#contacto" data-wa-display>+53 5 6138878</a></li>
+            <li>Recogidas: Habana Vieja, Arroyo Naranjo y Boyeros</li>
+            <!-- TODO(alpha): añadir correo, horario y redes cuando el cliente los confirme -->
+            <li>Correo y redes: pendientes de confirmar con el cliente</li>
+          </ul>
+        </div>
+        <div>
+          <p class="site-footer__title">Secciones</p>
+          <ul class="site-footer__list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Dulce Delicia — La Habana, Cuba</p>
+        <p>Web beta de demostración · Tus datos se usan solo para responder tu encargo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== Botón flotante de WhatsApp ===================== -->
+  <div class="whatsapp-float">
+    <a class="whatsapp-float__label" href="#contacto" data-wa>Escríbenos por WhatsApp</a>
+    <a class="whatsapp-float__bubble" href="#contacto" data-wa aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- ===================== Lightbox ===================== -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button type="button" class="lightbox__btn lightbox__close" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button type="button" class="lightbox__btn lightbox__prev" aria-label="Imagen anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button type="button" class="lightbox__btn lightbox__next" aria-label="Imagen siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

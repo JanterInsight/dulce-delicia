@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cake pops de colores en palillos">
+  <circle cx="200" cy="150" r="120" fill="#F9E3D9" opacity="0.6"/>
+  <g stroke="#3B1F2B" stroke-width="4" stroke-linecap="round">
+    <path d="M132 210 v-96"/><path d="M200 210 v-104"/><path d="M268 210 v-96"/>
+  </g>
+  <circle cx="132" cy="102" r="30" fill="#D6336C" stroke="#3B1F2B" stroke-width="4"/>
+  <circle cx="200" cy="94" r="30" fill="#2A9D8F" stroke="#3B1F2B" stroke-width="4"/>
+  <circle cx="268" cy="102" r="30" fill="#E9B44C" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M118 96 q6 -10 14 -4 M124 104 q6 -10 14 -4" fill="none" stroke="#FFF6E9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M186 88 q6 -10 14 -4 M192 96 q6 -10 14 -4" fill="none" stroke="#FFF6E9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M254 96 q6 -10 14 -4 M260 104 q6 -10 14 -4" fill="none" stroke="#FFF6E9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 210 h216 q8 0 8 8 v10 q0 8 -8 8 h-216 q-8 0 -8 -8 v-10 q0 -8 8 -8z" fill="#C2185B" stroke="#3B1F2B" stroke-width="4"/>
+  <path d="M100 224 h200" stroke="#FFF6E9" stroke-width="4"/>
+</svg>

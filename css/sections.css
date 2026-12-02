@@ -1,0 +1,468 @@
+/* ==========================================================================
+   sections.css — hero, servicios, sobre nosotros, galería, contacto.
+   Ritmo: bloques de papel (crema) alternos con paneles blancos con cinta
+   adhesiva (washi tape); más espacio sobre cada título que bajo él.
+   ========================================================================== */
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+.hero {
+  padding-block: var(--space-16) var(--space-12);
+}
+
+.hero__grid {
+  display: grid;
+  gap: var(--space-10);
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+.hero__title {
+  margin-bottom: var(--space-5);
+}
+
+.hero__title em {
+  font-style: normal;
+  color: var(--color-primary);
+}
+
+.hero__sub {
+  font-size: var(--text-lg);
+  color: var(--color-ink-muted);
+  margin-bottom: var(--space-8);
+}
+
+.hero__cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.hero__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* Chips de confianza: etiquetas pequeñas de papel */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-surface);
+  border: 2px solid var(--color-primary-tint);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.chip svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Ilustración del hero: único momento de movimiento orquestado (flotación) */
+.hero__art {
+  width: min(100%, 520px);
+  margin-inline: auto;
+  animation: hero-float 6s var(--ease-out) infinite alternate;
+  filter: drop-shadow(0 18px 28px rgba(59, 31, 43, 0.16));
+}
+
+@keyframes hero-float {
+  from { transform: translateY(6px) rotate(-0.6deg); }
+  to   { transform: translateY(-10px) rotate(0.6deg); }
+}
+
+/* ==========================================================================
+   Servicios — etiquetas de regalo (la destacada abarca doble columna)
+   ========================================================================== */
+
+.servicios__grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+.tag--featured {
+  background: linear-gradient(180deg, var(--color-surface), var(--color-primary-tint));
+}
+
+.tag--featured .tag__text {
+  font-size: var(--text-base);
+  max-width: 46ch;
+}
+
+/* ==========================================================================
+   Sobre nosotros — panel blanco con cinta adhesiva (washi tape)
+   ========================================================================== */
+
+.section--panel {
+  position: relative;
+  background: var(--color-surface);
+  border-block: 2px solid rgba(59, 31, 43, 0.12);
+}
+
+/* Cinta adhesiva en las esquinas del panel */
+.section--panel::before,
+.section--panel::after {
+  content: "";
+  position: absolute;
+  width: 96px;
+  height: 26px;
+  background: var(--color-dorado);
+  opacity: 0.55;
+}
+
+.section--panel::before {
+  top: -13px;
+  left: 12%;
+  transform: rotate(-3deg);
+}
+
+.section--panel::after {
+  bottom: -13px;
+  right: 10%;
+  transform: rotate(2.5deg);
+}
+
+.sobre__grid {
+  display: grid;
+  gap: var(--space-10);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+.sobre__values {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.sobre__value {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.sobre__value svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  color: var(--color-accent);
+}
+
+/* Bloque 50/50: dos mitades en equilibrio (reserva del negocio) */
+.reserva {
+  display: grid;
+  gap: 0;
+  grid-template-columns: 1fr 1fr;
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.reserva__half {
+  padding: var(--space-6);
+  background: var(--color-surface);
+}
+
+.reserva__half:first-child {
+  background: var(--color-primary-tint);
+  border-right: 2px dashed var(--color-ink);
+}
+
+.reserva__pct {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.reserva__half p {
+  font-size: var(--text-sm);
+  margin-top: var(--space-3);
+}
+
+/* ==========================================================================
+   Galería
+   ========================================================================== */
+
+.galeria__grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.galeria__item {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface);
+  cursor: zoom-in;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--dur-mid) var(--ease-out),
+    box-shadow var(--dur-mid) var(--ease-out);
+}
+
+.galeria__item:hover,
+.galeria__item:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.galeria__item img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+
+.galeria__item:hover img {
+  transform: scale(1.04);
+}
+
+.galeria__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  color: var(--color-ink);
+  border-top: 2px solid rgba(59, 31, 43, 0.12);
+}
+
+.galeria__zoom {
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Contacto + Ubicación
+   ========================================================================== */
+
+.contacto__grid {
+  display: grid;
+  gap: var(--space-10);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+.contacto__card {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-5);
+}
+
+.contacto__card-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--color-accent-tint);
+  color: var(--color-accent);
+}
+
+.contacto__card-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.contacto__card h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-1);
+}
+
+.contacto__card p {
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+}
+
+.contacto__card a {
+  font-weight: 800;
+}
+
+.puntos__list {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.puntos__list li {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.puntos__list svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--color-primary);
+}
+
+/* Mapa embebido */
+.mapa {
+  margin-top: var(--space-10);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  background: var(--color-surface);
+}
+
+.mapa__frame {
+  display: block;
+  width: 100%;
+  height: 380px;
+  border: 0;
+  filter: saturate(1.05);
+}
+
+.mapa__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-top: 2px solid rgba(59, 31, 43, 0.12);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Breakpoints: mobile-first
+   ========================================================================== */
+
+/* Teléfono grande en adelante */
+@media (min-width: 640px) {
+  .hero__grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .servicios__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sobre__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contacto__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Tableta en adelante */
+@media (min-width: 900px) {
+  .servicios__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tag--featured {
+    grid-column: span 2;
+  }
+
+  .section {
+    padding-block: var(--space-20);
+  }
+}
+
+/* Escritorio */
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: var(--space-20) var(--space-16);
+  }
+}
+
+/* Escritorio: la nav se muestra aunque el HTML traiga hidden (sin JS) */
+@media (min-width: 900px) {
+  .nav[hidden] {
+    display: block;
+  }
+}
+
+/* Móvil: nav se colapsa a panel */
+@media (max-width: 899px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-header__inner {
+    position: relative;
+  }
+
+  .nav {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    right: 0;
+    background: var(--color-surface);
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: var(--space-4);
+  }
+
+  .nav[hidden] {
+    display: none;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+  }
+
+  .nav__link {
+    display: block;
+    padding: var(--space-3) var(--space-4);
+    border-bottom: none;
+    border-radius: var(--radius-sm);
+  }
+
+  .nav__link:hover,
+  .nav__link:focus-visible {
+    background: var(--color-primary-tint);
+    border-bottom: none;
+  }
+
+  .nav__cta {
+    margin-top: var(--space-3);
+  }
+
+  .nav__cta .btn {
+    width: 100%;
+  }
+}
+
+/* Móvil pequeño: la etiqueta del botón flotante se oculta */
+@media (max-width: 480px) {
+  .whatsapp-float__label {
+    display: none;
+  }
+}

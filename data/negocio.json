@@ -1,0 +1,35 @@
+{
+  "negocio": "Dulce Delicia",
+  "tipo": "Cakes y postres personalizados para celebraciones",
+  "personaACargo": "Pendiente de confirmar con el cliente",
+  "telefono": "+5356138878",
+  "telefonoDisplay": "+53 5 6138878",
+  "email": "",
+  "emailPendiente": true,
+  "redes": {
+    "facebook": null,
+    "instagram": null,
+    "telegram": null
+  },
+  "redesPendientes": true,
+  "horario": null,
+  "horarioPendiente": true,
+  "ciudad": "La Habana, Cuba",
+  "puntosRecogida": ["Habana Vieja", "Arroyo Naranjo", "Boyeros"],
+  "servicios": [
+    "Cakes y postres personalizados",
+    "Variedad de sabores",
+    "Diseños personalizados",
+    "Mensajería a toda La Habana",
+    "Sistema de reserva 50/50"
+  ],
+  "mensajeWhatsapp": "Hola Dulce Delicia, me interesa hacer un encargo.",
+  "form": {
+    "destino": "whatsapp",
+    "destinoMailto": "Pendiente de confirmar con el cliente"
+  },
+  "mapa": {
+    "embed": "https://maps.google.com/maps?q=Habana%20Vieja%2C%20La%20Habana%2C%20Cuba&z=14&output=embed",
+    "verEnMapa": "https://www.google.com/maps/search/?api=1&query=Habana+Vieja%2C+La+Habana%2C+Cuba"
+  }
+}
